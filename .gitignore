@@ -1,0 +1,16 @@
+# Ignore build folder
+build/
+
+# Ignore egg-info folder
+celery_learning.egg-info/
+
+# Ignore Python virtual environment
+celery-learning/
+
+# Ignore pycache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore database file
+dcelery/dcelecry/db.sqlite3
